@@ -193,6 +193,6 @@
     "@vue/runtime-core": "^3.4.21",
     "puppeteer-core": "^22.15.0",
     "sass": "^1.94.2",
-    "vite": "5.2.8"
+    "vite": "6.4.6"
   }
 }
